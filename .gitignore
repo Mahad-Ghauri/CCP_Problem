@@ -1,0 +1,26 @@
+# macOS
+.DS_Store
+
+# Report deliverables (matches any folder)
+CCP_Part1_Design_Report.docx
+CCP_Part1_Design_Report.pdf
+
+# Run logs / outputs
+*.err
+*.out
+
+# .NET build output
+bin/
+obj/
+
+# Compiled C++ binaries
+featsel/fs_seq
+featsel/fs_omp
+featsel/gen_waveform
+*.o
+*.dSYM/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
