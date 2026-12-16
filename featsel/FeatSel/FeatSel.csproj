@@ -5,7 +5,7 @@
     <Nullable>disable</Nullable>
     <Optimize>true</Optimize>
     <InvariantGlobalization>true</InvariantGlobalization>
-    <TieredPGO>true</TieredPGO>
+    <TieredPGO>false</TieredPGO>
     <ServerGarbageCollector>false</ServerGarbageCollector>
   </PropertyGroup>
 </Project>

@@ -4,6 +4,8 @@
 # Report deliverables (matches any folder)
 CCP_Part1_Design_Report.docx
 CCP_Part1_Design_Report.pdf
+PDC_CCP_Problem_Ideas_and_Guidelines.docx
+CCP_Parallel_Distributed_Computing (1) (1).docx
 
 # Run logs / outputs
 *.err
