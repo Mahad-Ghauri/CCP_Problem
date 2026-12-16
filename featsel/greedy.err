@@ -1,0 +1,13 @@
+rows train/val/test = 2998/1001/1001, load+split+scale = 12.9 ms
+step 1 k=1 fitness=0.5190 candidates=40
+step 2 k=2 fitness=0.6933 candidates=39
+step 3 k=3 fitness=0.7368 candidates=38
+step 4 k=4 fitness=0.7492 candidates=37
+step 5 k=5 fitness=0.7937 candidates=36
+step 6 k=6 fitness=0.8042 candidates=35
+step 7 k=7 fitness=0.8147 candidates=34
+step 8 k=8 fitness=0.8232 candidates=33
+step 9 k=9 fitness=0.8327 candidates=32
+step 10 k=10 fitness=0.8342 candidates=31
+step 11 k=11 fitness=0.8357 candidates=30
+step 12 k=12 fitness=0.8362 candidates=29

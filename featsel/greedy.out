@@ -1,0 +1,2 @@
+greedy,mask=0002015ff0,k=12,val_acc=0.8422,fitness=0.8362,test_acc=0.8222,evals=442,cache_hits=1,time_ms=3007.9
+  features: x5 x6 x7 x8 x9 x10 x11 x12 x13 x15 x17 x26

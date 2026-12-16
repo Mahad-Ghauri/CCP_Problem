@@ -35,6 +35,12 @@ if p2:
         if a and b: rows.append([n, f'{med(a)/1000:.2f}', f'{med(b)/1000:.2f}', f'{med(a)/med(b):.2f}'])
     table('Input size, SIMD kernel', ['rows', '1 thread s', '6 threads s', 'speedup'], rows)
 
+im = load('results/imbalance.csv')
+if im:
+    g = group(im, 'sched'); s0 = med(g[('static',)])
+    table('Load imbalance before and after: 200 masks of 1 to 40 features in size order, 6 threads', ['schedule', 'runs', 'median s', 'idle %', 'time vs static'],
+          [[k[0], len(v), f'{med(v)/1000:.2f}', f"{med(v,'idle_pct'):.1f}", f'{(med(v)/s0-1)*100:+.0f}%'] for k, v in g.items()])
+
 base, p3 = load('results/part3_baseline.csv'), load('results/part3.csv')
 if base and p3:
     b = {(r[0], r[1]): med(v) for r, v in group(base, 'tag', 'kernel').items()}

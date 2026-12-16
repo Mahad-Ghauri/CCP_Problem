@@ -1,0 +1,19 @@
+PASS  hand-made kNN, feature x1 (scalar): 3 of 3 correct
+PASS  hand-made kNN, reversed feature x2 (scalar): 1 of 3 correct
+PASS  hand-made kNN, feature x1 (simd): 3 of 3 correct
+PASS  hand-made kNN, reversed feature x2 (simd): 1 of 3 correct
+PASS  split is 60/20/20 and covers all rows
+PASS  scalar kernel == SIMD kernel (60 random masks, hold-out)
+PASS  scalar kernel == SIMD kernel (60 random masks, 5-fold CV)
+PASS  GA with static schedule == sequential (2, 3, 8 threads)
+PASS  GA with dynamic schedule == sequential (2, 3, 8 threads)
+PASS  GA with guided schedule == sequential (2, 3, 8 threads)
+PASS  GA with lpt schedule == sequential (2, 3, 8 threads)
+PASS  GA with parfor schedule == sequential (2, 3, 8 threads)
+PASS  depth-first full search == brute force over 1023 masks
+PASS  full search: 4 threads, other slice size, same best mask
+PASS  big-file generator: 1 thread == 4 threads
+PASS  bulk classification: 4 threads, other chunk size == sequential
+PASS  checkpoint: crash at generation 5, resume == uninterrupted run
+PASS  distributed GA, 3 workers x 2 threads == sequential
+ALL TESTS PASSED

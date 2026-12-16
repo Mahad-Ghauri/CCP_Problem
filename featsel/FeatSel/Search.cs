@@ -125,6 +125,22 @@ sealed class Search
         ulong best = ms[0]; foreach (var m in ms) if (Tasks.Better(m, cache[m], best, cache[best])) best = m;
         return best;
     }
+    /// Uneven workload: 5 random masks of every size 1..40, in size order (task cost varies about 16 times).
+    public ulong Sweep()
+    {
+        var R = new Rng(99); var ms = new List<ulong>();
+        for (int k = 1; k <= Core.D; k++)
+            for (int r = 0; r < 5; r++)
+            {
+                var p = Enumerable.Range(0, Core.D).ToArray();
+                for (int i = Core.D - 1; i > 0; i--) { int q = R.Below(i + 1); (p[i], p[q]) = (p[q], p[i]); }
+                ulong m = 0; for (int j = 0; j < k; j++) m |= 1UL << p[j];
+                ms.Add(m);
+            }
+        ScoreNew(ms);
+        ulong best = ms[0]; foreach (var m in ms) if (Tasks.Better(m, cache[m], best, cache[best])) best = m;
+        return best;
+    }
     /// Design C: all 2^m subsets of 'allowed', split into slices of 2^h masks.
     public ulong Exhaust(ulong allowed, int h)
     {

@@ -1,0 +1,2 @@
+rows train/val/test = 2998/1001/1001, load+split+scale = 13.3 ms
+PROFILE total_ms=37404.8 eval_ms=37398.6 ga_ops_ms=1.2 other_ms=5.0 evals=3385 hits=1715

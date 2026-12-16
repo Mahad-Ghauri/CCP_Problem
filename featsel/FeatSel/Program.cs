@@ -12,6 +12,7 @@ static class Program
   base | greedy | costk  data.csv
   ga      data.csv [seed pop gens threads]  genetic algorithm
   random  data.csv seed n                   n random masks
+  sweep   data.csv                          200 masks of very uneven size (load-balance test)
   exhaust data.csv allowedMaskHex           every subset of the allowed features
   bulk    data.csv maskHex big.bin [rows]   classify every record of the big file
   worker  data.csv masterHost port          join a distributed run
@@ -81,6 +82,7 @@ worker:     --threads T --name text --bulk big.bin --stay 1 --retry seconds";
             case "base": text.Add(S.Describe("all40", Core.ALL)); text.Add(S.Describe("x1-x21", (1UL << 21) - 1)); Stop(); break;
             case "greedy": best = S.Greedy(); Stop(); text.Add(S.Describe("greedy", best)); break;
             case "random": Need(3); best = S.Random(ulong.Parse(a[2]), int.Parse(a[3])); Stop(); text.Add(S.Describe("random", best)); break;
+            case "sweep": best = S.Sweep(); Stop(); text.Add(S.Describe("sweep", best)); break;
             case "exhaust": Need(2); best = S.Exhaust(Hex(a[2]), 10); Stop(); text.Add(S.Describe("exhaust", best)); break;
             case "ga":
                 ulong seed = a.Count > 2 ? ulong.Parse(a[2]) : 1; int pop = a.Count > 3 ? int.Parse(a[3]) : 100, gens = a.Count > 4 ? int.Parse(a[4]) : 50;

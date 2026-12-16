@@ -10,6 +10,10 @@ CCP_Parallel_Distributed_Computing (1) (1).docx
 # Run logs / outputs
 *.err
 *.out
+!featsel/cs_results/*.out
+!featsel/cs_results/*.err
+!featsel/ga_seed*
+!featsel/greedy.*
 
 # .NET build output
 bin/
@@ -26,3 +30,8 @@ featsel/gen_waveform
 __pycache__/
 *.pyc
 .venv/
+
+# Generated programs and big data
+featsel/build/
+*.bin
+*.ckpt

@@ -53,3 +53,41 @@ ga,mask=020003fff4,k=16,correct=3357/3999,fitness=0.8315,val_acc=0.8482,test_acc
 random,mask=8f5007fde6,k=22,correct=3221/3999,fitness=0.7945,val_acc=0.7892,test_acc=0.7802,evals=3700
   features: x2 x3 x6 x7 x8 x9 x11 x12 x13 x14 x15 x16 x17 x18 x19 x29 x31 x33 x34 x35 x36 x40
 # ga W5k.csv 4 100 50 --score cv
+ga,mask=020003dffc,k=16,correct=3355/3999,fitness=0.8310,val_acc=0.8501,test_acc=0.8222,evals=3576
+  features: x3 x4 x5 x6 x7 x8 x9 x10 x11 x12 x13 x15 x16 x17 x18 x34
+# random W5k.csv 4 3700 --score cv
+random,mask=a0414ffeb8,k=20,correct=3243/3999,fitness=0.8010,val_acc=0.8272,test_acc=0.8062,evals=3700
+  features: x4 x5 x6 x8 x10 x11 x12 x13 x14 x15 x16 x17 x18 x19 x20 x23 x25 x31 x38 x40
+# ga W5k.csv 5 100 50 --score cv
+ga,mask=020003fff4,k=16,correct=3357/3999,fitness=0.8315,val_acc=0.8482,test_acc=0.8162,evals=4044
+  features: x3 x5 x6 x7 x8 x9 x10 x11 x12 x13 x14 x15 x16 x17 x18 x34
+# random W5k.csv 5 3700 --score cv
+random,mask=a752077ef8,k=22,correct=3239/3999,fitness=0.7990,val_acc=0.8062,test_acc=0.7832,evals=3700
+  features: x4 x5 x6 x7 x8 x10 x11 x12 x13 x14 x15 x17 x18 x19 x26 x29 x31 x33 x34 x35 x38 x40
+# ga W5k.csv 1 100 50 --lambda 0
+ga,mask=200203defe,k=17,correct=861/1001,fitness=0.8601,val_acc=0.8601,test_acc=0.8092,evals=3520
+  features: x2 x3 x4 x5 x6 x7 x8 x10 x11 x12 x13 x15 x16 x17 x18 x26 x38
+# ga W5k.csv 1 100 50 --lambda 0.01
+ga,mask=2020037ef4,k=15,correct=862/1001,fitness=0.8574,val_acc=0.8611,test_acc=0.8212,evals=3713
+  features: x3 x5 x6 x7 x8 x10 x11 x12 x13 x14 x15 x17 x18 x30 x38
+# ga W5k.csv 1 100 50 --lambda 0.05
+ga,mask=000003cefc,k=13,correct=854/1001,fitness=0.8369,val_acc=0.8531,test_acc=0.8162,evals=3324
+  features: x3 x4 x5 x6 x7 x8 x10 x11 x12 x15 x16 x17 x18
+# ga W5k.csv 1 100 50 --allow 7FE003FF
+ga,mask=00000003f9,k=8,correct=771/1001,fitness=0.7662,val_acc=0.7702,test_acc=0.7473,evals=1232
+  features: x1 x4 x5 x6 x7 x8 x9 x10
+# ga W5k.csv 2 100 50 --allow 7FE003FF
+ga,mask=00000003f9,k=8,correct=771/1001,fitness=0.7662,val_acc=0.7702,test_acc=0.7473,evals=1244
+  features: x1 x4 x5 x6 x7 x8 x9 x10
+# ga W5k.csv 3 100 50 --allow 7FE003FF
+ga,mask=00000003f9,k=8,correct=771/1001,fitness=0.7662,val_acc=0.7702,test_acc=0.7473,evals=1252
+  features: x1 x4 x5 x6 x7 x8 x9 x10
+# ga W5k.csv 4 100 50 --allow 7FE003FF
+ga,mask=00000003f9,k=8,correct=771/1001,fitness=0.7662,val_acc=0.7702,test_acc=0.7473,evals=1200
+  features: x1 x4 x5 x6 x7 x8 x9 x10
+# ga W5k.csv 5 100 50 --allow 7FE003FF
+ga,mask=00000003f9,k=8,correct=771/1001,fitness=0.7662,val_acc=0.7702,test_acc=0.7473,evals=1314
+  features: x1 x4 x5 x6 x7 x8 x9 x10
+# exhaust W5k.csv 7FE003FF
+exhaust,mask=00000003f9,k=8,correct=771/1001,fitness=0.7662,val_acc=0.7702,test_acc=0.7473,evals=1048575
+  features: x1 x4 x5 x6 x7 x8 x9 x10
