@@ -17,7 +17,7 @@ deploy() {
 }
 case "${1:-}" in
   up)
-    for v in $VMS; do multipass info $v >/dev/null 2>&1 || multipass launch 26.04 --name $v --cpus 2 --memory 2G --disk 8G; done
+    for v in $VMS; do multipass info $v >/dev/null 2>&1 || multipass launch "${IMAGE:-26.04}" --name $v --cpus 2 --memory 2G --disk 8G; done
     deploy
     for v in $VMS; do   # same seed on every node, so every node builds the same file
       multipass exec $v -- bash -c "test -s D2.bin || ./FeatSel genbig $BULK_ROWS 2026 D2.bin --threads 2"

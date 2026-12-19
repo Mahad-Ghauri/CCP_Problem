@@ -1,0 +1,1 @@
+bulk,mask=200203defe,records=10000000,correct=8111379,accuracy=0.811138,predictions_checksum=c88f518e52b14ff9

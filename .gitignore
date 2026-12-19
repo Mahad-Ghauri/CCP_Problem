@@ -1,11 +1,15 @@
-# macOS
+# macOS, editors, Office lock files
 .DS_Store
+.vscode/
+.idea/
+.claude/
+~$*
 
-# Report deliverables (matches any folder)
-CCP_Part1_Design_Report.docx
-CCP_Part1_Design_Report.pdf
-PDC_CCP_Problem_Ideas_and_Guidelines.docx
-CCP_Parallel_Distributed_Computing (1) (1).docx
+# Documents and reports (kept on disk and in the submission ZIPs, not in Git)
+*.md
+*.docx
+*.pdf
+featsel/report/
 
 # Run logs / outputs
 *.err
@@ -35,3 +39,11 @@ __pycache__/
 featsel/build/
 *.bin
 *.ckpt
+
+# Submission files (built by featsel/scripts/make_zips.sh)
+submission/
+
+# Leftover trial for real laptops (not used; the cluster is the 3 VMs)
+featsel/scripts/lab.sh
+featsel/results/lab/
+featsel/results/lab_faults.csv

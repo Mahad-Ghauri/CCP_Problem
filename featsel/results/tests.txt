@@ -14,6 +14,17 @@ PASS  depth-first full search == brute force over 1023 masks
 PASS  full search: 4 threads, other slice size, same best mask
 PASS  big-file generator: 1 thread == 4 threads
 PASS  bulk classification: 4 threads, other chunk size == sequential
+1797677615385 RESUME from checkpoint at generation 5
 PASS  checkpoint: crash at generation 5, resume == uninterrupted run
+1797677615557 worker t2 joined as 1, threads=2
+1797677615567 worker t1 joined as 2, threads=2
+1797677615568 MASTER listening on port 32828, waiting for 3 worker(s)
+1797677615573 worker t3 joined as 3, threads=2
+1797677615796 JOIN worker 1 t2 threads=2 rtt_ms=0.962 mbps=8238
+1797677615803 JOIN worker 3 t3 threads=2 rtt_ms=0.664 mbps=620
+1797677615804 JOIN worker 2 t1 threads=2 rtt_ms=0.851 mbps=840
+1797677616174 NODE 1 t2 threads=2 tasks=75 compute_ms=37
+1797677616174 NODE 3 t3 threads=2 tasks=75 compute_ms=35
+1797677616174 NODE 2 t1 threads=2 tasks=81 compute_ms=37
 PASS  distributed GA, 3 workers x 2 threads == sequential
 ALL TESTS PASSED

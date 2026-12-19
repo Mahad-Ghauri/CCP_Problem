@@ -205,6 +205,7 @@ sealed class Master : Backend
             Thread.Sleep(100); tick++;
             lock (L)
             {
+                if (stop) return;                  // Dispose() ran while this thread slept: the outboxes are closed
                 long now = Core.Now();
                 foreach (var n in nodes.Where(n => Core.Ms(n.LastSeen, now) > Wire.DEAD_MS).ToArray()) Bury(n, "no heartbeat for 1.5 s");
                 if (tick % 5 == 0) foreach (var n in nodes) n.Outbox.Add(ping);
